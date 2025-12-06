@@ -1,0 +1,35 @@
+name: gallery_app
+description: معرض لوحات فنية مع 18 لوحة
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/splash/logo.png
+    - assets/images/slider/
+    - assets/images/van_gogh/van_gogh1.jpg
+    - assets/images/van_gogh/van_gogh2.jpg
+    - assets/images/van_gogh/van_gogh3.jpg
+    - assets/images/van_gogh/van_gogh4.jpg
+    - assets/images/van_gogh/van_gogh5.jpg
+    - assets/images/van_gogh/van_gogh6.jpg
+    - assets/images/charcoal/charcoal1.jpg
+    - assets/images/charcoal/charcoal2.jpg
+    - assets/images/charcoal/charcoal3.jpg
+    - assets/images/charcoal/charcoal4.jpg
+    - assets/images/charcoal/charcoal5.jpg
+    - assets/images/charcoal/charcoal6.jpg
+    - assets/images/calligraphy/calligraphy1.jpg
+    - assets/images/calligraphy/calligraphy2.jpg
+    - assets/images/calligraphy/calligraphy3.jpg
+    - assets/images/calligraphy/calligraphy4.jpg
+    - assets/images/calligraphy/calligraphy5.jpg
+    - assets/images/calligraphy/calligraphy6.jpg
